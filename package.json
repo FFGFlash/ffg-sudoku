@@ -3,8 +3,10 @@
   "version": "2.1.0",
   "description": "Easily generate, solve, grade and validate Sudokus",
   "main": "index.js",
+  "type": "module",
   "scripts": {
-    "test": "cls & node test.js"
+    "build": "tsc",
+    "test": "vitest"
   },
   "repository": {
     "type": "git",
@@ -18,5 +20,10 @@
   "bugs": {
     "url": "https://github.com/FFGFlash/ffg-sudoku/issues"
   },
-  "homepage": "https://github.com/FFGFlash/ffg-sudoku#readme"
+  "homepage": "https://github.com/FFGFlash/ffg-sudoku#readme",
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.16"
+  }
 }
